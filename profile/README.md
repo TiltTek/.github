@@ -91,7 +91,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 
 ✅ **released** · 🧪 **in incubation**
 
-**134 packages:** 99 released, 35 in incubation. The released packages are developed in the public monorepo
+**136 packages:** 103 released, 33 in incubation. The released packages are developed in the public monorepo
 [`tilttek`](https://github.com/TiltTek/tilttek), each split into its own read-only repository.
 
 <details>
@@ -200,17 +200,18 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 </details>
 
 <details>
-<summary><b>Campaigns &amp; worlds</b> — ✅ 7 · 🧪 9</summary>
+<summary><b>Campaigns &amp; worlds</b> — ✅ 9 · 🧪 8</summary>
 
 - [`tilttek/session-scheduler`](https://github.com/TiltTek/session-scheduler) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/session-scheduler)) — Campaign sessions: recurrence, absences, rescheduling
+- [`tilttek/journal`](https://github.com/TiltTek/journal) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/journal)) — Journals of many kinds: session recaps, character and solo journals
 - [`tilttek/factions`](https://github.com/TiltTek/factions) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/factions)) — Factions, their reputation and their clocks
 - [`tilttek/downtime`](https://github.com/TiltTek/downtime) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/downtime)) — Downtime between adventures: crafting, research, training
 - [`tilttek/homebrew-hub`](https://github.com/TiltTek/homebrew-hub) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/homebrew-hub)) — House rules shared, rated and reused from table to table
 - [`tilttek/fantasy-calendar`](https://github.com/TiltTek/fantasy-calendar) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/fantasy-calendar)) — Fantasy calendars
 - [`tilttek/weather`](https://github.com/TiltTek/weather) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/weather)) — In-world weather: seasons and climate zones, conditions that follow the day before, reproducible from a seed
 - [`tilttek/puzzle-builder`](https://github.com/TiltTek/puzzle-builder) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/puzzle-builder)) — Puzzles checked on the server: normalised answers, bounded guesses, tiered hints, an unlock graph
+- [`tilttek/journal-bundle`](https://github.com/TiltTek/journal-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/journal-bundle)) — A campaign's journal in Symfony: entries and blocks stored at a version, exported and erased
 - `tilttek/campaign-wiki` · 🧪 in incubation — A campaign wiki and the GM's secrets
-- `tilttek/journal` · 🧪 in incubation — Journals of many kinds: session recaps, character and solo journals
 - `tilttek/campaign-stats` · 🧪 in incubation — A campaign's statistics
 - `tilttek/in-character-mail` · 🧪 in incubation — In-character letters between sessions, read by the GM
 - `tilttek/legacy-campaign` · 🧪 in incubation — Legacy campaigns and their permanent changes
@@ -257,13 +258,14 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 </details>
 
 <details>
-<summary><b>Hobbies</b> — ✅ 2 · 🧪 4</summary>
+<summary><b>Hobbies</b> — ✅ 4 · 🧪 3</summary>
 
 - [`tilttek/wargame-army`](https://github.com/TiltTek/wargame-army) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/wargame-army)) — Army lists on a generic engine, against a catalogue the application provides
+- [`tilttek/reading-quests`](https://github.com/TiltTek/reading-quests) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/reading-quests)) — Reading quests for a book
 - [`tilttek/writing-goals`](https://github.com/TiltTek/writing-goals) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/writing-goals)) — An author's writing goals: a plan that bends to the days they write, and no streak to break
+- [`tilttek/reading-quests-bundle`](https://github.com/TiltTek/reading-quests-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/reading-quests-bundle)) — Reading quests in Symfony: each reader's place in a book, pages or minutes counted once, yearly goals
 - `tilttek/minis-tracker` · 🧪 in incubation — Track miniatures bought, built and painted
 - `tilttek/paint-recipes` · 🧪 in incubation — Miniature paint recipes: colours, steps, photos
-- `tilttek/reading-quests` · 🧪 in incubation — Reading quests for a book
 - `tilttek/geocache-quests` · 🧪 in incubation — Geocache quests
 
 </details>
@@ -378,7 +380,7 @@ probabilités, et les classements se font sur accord.
 
 ✅ **publié** · 🧪 **en incubation**
 
-**134 paquets :** 99 publiés, 35 en incubation. Les paquets publiés sont développés dans
+**136 paquets :** 103 publiés, 33 en incubation. Les paquets publiés sont développés dans
 le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés chacun dans son propre dépôt en lecture seule.
 
 <details>
@@ -487,17 +489,18 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 </details>
 
 <details>
-<summary><b>Campagnes et mondes</b> — ✅ 7 · 🧪 9</summary>
+<summary><b>Campagnes et mondes</b> — ✅ 9 · 🧪 8</summary>
 
 - [`tilttek/session-scheduler`](https://github.com/TiltTek/session-scheduler) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/session-scheduler)) — Les séances d'une campagne : récurrence, absences, report
+- [`tilttek/journal`](https://github.com/TiltTek/journal) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/journal)) — Un journal à genres : résumés de séance, journaux de personnage et de jeu solo
 - [`tilttek/factions`](https://github.com/TiltTek/factions) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/factions)) — Les factions, leur réputation et leurs horloges
 - [`tilttek/downtime`](https://github.com/TiltTek/downtime) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/downtime)) — Les activités entre deux aventures : métier, recherche, entraînement
 - [`tilttek/homebrew-hub`](https://github.com/TiltTek/homebrew-hub) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/homebrew-hub)) — Les règles maison partagées, notées et reprises d'une table à l'autre
 - [`tilttek/fantasy-calendar`](https://github.com/TiltTek/fantasy-calendar) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/fantasy-calendar)) — Les calendriers imaginaires
 - [`tilttek/weather`](https://github.com/TiltTek/weather) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/weather)) — La météo du monde du jeu : saisons et zones climatiques, conditions qui suivent la veille, reproductible à partir d'une graine
 - [`tilttek/puzzle-builder`](https://github.com/TiltTek/puzzle-builder) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/puzzle-builder)) — Des énigmes vérifiées sur le serveur : réponses normalisées, propositions bornées, indices par paliers, graphe de déverrouillage
+- [`tilttek/journal-bundle`](https://github.com/TiltTek/journal-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/journal-bundle)) — Le journal d'une campagne dans Symfony : entrées et blocs gardés par version, exportés et effacés
 - `tilttek/campaign-wiki` · 🧪 en incubation — Le wiki d'une campagne et les secrets du meneur
-- `tilttek/journal` · 🧪 en incubation — Un journal à genres : résumés de séance, journaux de personnage et de jeu solo
 - `tilttek/campaign-stats` · 🧪 en incubation — Les statistiques d'une campagne
 - `tilttek/in-character-mail` · 🧪 en incubation — Le courrier en personnage entre les séances, lu par le meneur
 - `tilttek/legacy-campaign` · 🧪 en incubation — Les campagnes héritage et leurs changements permanents
@@ -544,13 +547,14 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 </details>
 
 <details>
-<summary><b>Loisirs</b> — ✅ 2 · 🧪 4</summary>
+<summary><b>Loisirs</b> — ✅ 4 · 🧪 3</summary>
 
 - [`tilttek/wargame-army`](https://github.com/TiltTek/wargame-army) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/wargame-army)) — Des listes d'armée sur un moteur générique, contre un catalogue que fournit l'application
+- [`tilttek/reading-quests`](https://github.com/TiltTek/reading-quests) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/reading-quests)) — Les quêtes de lecture d'un livre
 - [`tilttek/writing-goals`](https://github.com/TiltTek/writing-goals) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/writing-goals)) — Les objectifs d'écriture d'un auteur : un plan qui suit les jours où il écrit, sans série à briser
+- [`tilttek/reading-quests-bundle`](https://github.com/TiltTek/reading-quests-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/reading-quests-bundle)) — Les quêtes de lecture dans Symfony : la place de chaque lecteur dans un livre, pages ou minutes comptées une fois, objectifs annuels
 - `tilttek/minis-tracker` · 🧪 en incubation — Le suivi des figurines achetées, montées et peintes
 - `tilttek/paint-recipes` · 🧪 en incubation — Les recettes de peinture des figurines : couleurs, étapes, photos
-- `tilttek/reading-quests` · 🧪 en incubation — Les quêtes de lecture d'un livre
 - `tilttek/geocache-quests` · 🧪 en incubation — Les quêtes de géocache
 
 </details>
