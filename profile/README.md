@@ -91,7 +91,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 
 ✅ **released** · 🧪 **in incubation**
 
-**136 packages:** 103 released, 33 in incubation. The released packages are developed in the public monorepo
+**140 packages:** 114 released, 26 in incubation. The released packages are developed in the public monorepo
 [`tilttek`](https://github.com/TiltTek/tilttek), each split into its own read-only repository.
 
 <details>
@@ -160,7 +160,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 </details>
 
 <details>
-<summary><b>At the table</b> — ✅ 14 · 🧪 4</summary>
+<summary><b>At the table</b> — ✅ 20 · 🧪 2</summary>
 
 - [`tilttek/table-safety`](https://github.com/TiltTek/table-safety) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/table-safety)) — Safety tools for tabletop games: lines and veils, anonymous signals, credits
 - [`tilttek/table-safety-bundle`](https://github.com/TiltTek/table-safety-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/table-safety-bundle)) — Safety tools in Symfony, with session-zero templates
@@ -168,18 +168,22 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 - [`tilttek/table-rules`](https://github.com/TiltTek/table-rules) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/table-rules)) — House rules written and accepted, and the rule variants a table picks
 - [`tilttek/spotlight`](https://github.com/TiltTek/spotlight) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/spotlight)) — Share playing time fairly and see who is waiting
 - [`tilttek/initiative-cards`](https://github.com/TiltTek/initiative-cards) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/initiative-cards)) — Initiative tracking with cards
+- [`tilttek/gm-screen`](https://github.com/TiltTek/gm-screen) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/gm-screen)) — A GM screen, on screen or printed
 - [`tilttek/session-prep`](https://github.com/TiltTek/session-prep) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/session-prep)) — Session preparation: scenes, NPCs, notes
 - [`tilttek/player-knowledge`](https://github.com/TiltTek/player-knowledge) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/player-knowledge)) — What players know, kept apart from what their characters know
 - [`tilttek/handouts`](https://github.com/TiltTek/handouts) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/handouts)) — Handouts given to players during play
 - [`tilttek/rpg-systems`](https://github.com/TiltTek/rpg-systems) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-systems)) — A registry of game systems: attributes, dice, terms
 - [`tilttek/reference-tables`](https://github.com/TiltTek/reference-tables) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/reference-tables)) — A system's reference tables
 - [`tilttek/rules-lookup`](https://github.com/TiltTek/rules-lookup) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rules-lookup)) — Search a system's rules, SRDs included
+- [`tilttek/flashcards`](https://github.com/TiltTek/flashcards) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/flashcards)) — Learn a system's rules with spaced-repetition cards
 - [`tilttek/encounter`](https://github.com/TiltTek/encounter) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/encounter)) — Encounters composed and balanced for the system
 - [`tilttek/grid`](https://github.com/TiltTek/grid) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/grid)) — Square, hex, isometric or no grid, alignment and DPI reading; tools, never a virtual tabletop
-- `tilttek/gm-screen` · 🧪 in incubation — A GM screen, on screen or printed
+- [`tilttek/rpg-data-fate-core`](https://github.com/TiltTek/rpg-data-fate-core) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-data-fate-core)) — Fate Core and Fate Accelerated rules, checked against the official SRD, with their CC BY 3.0 credit
+- [`tilttek/rpg-data-pf2e`](https://github.com/TiltTek/rpg-data-pf2e) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-data-pf2e)) — Pathfinder 2e rolls, variant rules, DCs and encounter budgets, with their ORC License notice
+- [`tilttek/rpg-data-srd-5.1`](https://github.com/TiltTek/rpg-data-srd-5.1) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-data-srd-5.1)) — The 5e rules of the SRD 5.1, checked against the official PDF, with their CC BY 4.0 credit
+- [`tilttek/rpg-data-srd-5.2`](https://github.com/TiltTek/rpg-data-srd-5.2) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-data-srd-5.2)) — The 5e rules of the SRD 5.2.1, checked against the official PDF, with their CC BY 4.0 credit
 - `tilttek/gm-tips` · 🧪 in incubation — Tips for the GM, by situation
 - `tilttek/soundboard` · 🧪 in incubation — Ambiences and sound effects for a session
-- `tilttek/flashcards` · 🧪 in incubation — Learn a system's rules with spaced-repetition cards
 
 </details>
 
@@ -200,9 +204,10 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 </details>
 
 <details>
-<summary><b>Campaigns &amp; worlds</b> — ✅ 9 · 🧪 8</summary>
+<summary><b>Campaigns &amp; worlds</b> — ✅ 10 · 🧪 7</summary>
 
 - [`tilttek/session-scheduler`](https://github.com/TiltTek/session-scheduler) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/session-scheduler)) — Campaign sessions: recurrence, absences, rescheduling
+- [`tilttek/campaign-wiki`](https://github.com/TiltTek/campaign-wiki) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/campaign-wiki)) — A campaign wiki and the GM's secrets
 - [`tilttek/journal`](https://github.com/TiltTek/journal) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/journal)) — Journals of many kinds: session recaps, character and solo journals
 - [`tilttek/factions`](https://github.com/TiltTek/factions) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/factions)) — Factions, their reputation and their clocks
 - [`tilttek/downtime`](https://github.com/TiltTek/downtime) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/downtime)) — Downtime between adventures: crafting, research, training
@@ -211,7 +216,6 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 - [`tilttek/weather`](https://github.com/TiltTek/weather) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/weather)) — In-world weather: seasons and climate zones, conditions that follow the day before, reproducible from a seed
 - [`tilttek/puzzle-builder`](https://github.com/TiltTek/puzzle-builder) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/puzzle-builder)) — Puzzles checked on the server: normalised answers, bounded guesses, tiered hints, an unlock graph
 - [`tilttek/journal-bundle`](https://github.com/TiltTek/journal-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/journal-bundle)) — A campaign's journal in Symfony: entries and blocks stored at a version, exported and erased
-- `tilttek/campaign-wiki` · 🧪 in incubation — A campaign wiki and the GM's secrets
 - `tilttek/campaign-stats` · 🧪 in incubation — A campaign's statistics
 - `tilttek/in-character-mail` · 🧪 in incubation — In-character letters between sessions, read by the GM
 - `tilttek/legacy-campaign` · 🧪 in incubation — Legacy campaigns and their permanent changes
@@ -271,15 +275,15 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 </details>
 
 <details>
-<summary><b>Live-action role-play</b> — 🧪 8</summary>
+<summary><b>Live-action role-play</b> — ✅ 4 · 🧪 4</summary>
 
+- [`tilttek/larp-economy`](https://github.com/TiltTek/larp-economy) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/larp-economy)) — A LARP's currency and trade
+- [`tilttek/larp-crafting`](https://github.com/TiltTek/larp-crafting) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/larp-crafting)) — LARP crafting
+- [`tilttek/larp-timeline`](https://github.com/TiltTek/larp-timeline) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/larp-timeline)) — The timeline of a LARP's world and events
+- [`tilttek/larp-rules-quiz`](https://github.com/TiltTek/larp-rules-quiz) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/larp-rules-quiz)) — A rules quiz before the first game
 - `tilttek/larp-characters` · 🧪 in incubation — LARP characters and their sheets
 - `tilttek/larp-checkin` · 🧪 in incubation — Player check-in on site
-- `tilttek/larp-economy` · 🧪 in incubation — A LARP's currency and trade
-- `tilttek/larp-crafting` · 🧪 in incubation — LARP crafting
 - `tilttek/larp-spells` · 🧪 in incubation — LARP spells
-- `tilttek/larp-timeline` · 🧪 in incubation — The timeline of a LARP's world and events
-- `tilttek/larp-rules-quiz` · 🧪 in incubation — A rules quiz before the first game
 - `tilttek/larp-plots` · 🧪 in incubation — Writing a LARP's plots, linked to its characters
 
 </details>
@@ -380,7 +384,7 @@ probabilités, et les classements se font sur accord.
 
 ✅ **publié** · 🧪 **en incubation**
 
-**136 paquets :** 103 publiés, 33 en incubation. Les paquets publiés sont développés dans
+**140 paquets :** 114 publiés, 26 en incubation. Les paquets publiés sont développés dans
 le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés chacun dans son propre dépôt en lecture seule.
 
 <details>
@@ -449,7 +453,7 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 </details>
 
 <details>
-<summary><b>À la table</b> — ✅ 14 · 🧪 4</summary>
+<summary><b>À la table</b> — ✅ 20 · 🧪 2</summary>
 
 - [`tilttek/table-safety`](https://github.com/TiltTek/table-safety) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/table-safety)) — Des outils de sécurité pour les jeux de table : lignes et voiles, signaux anonymes, crédits
 - [`tilttek/table-safety-bundle`](https://github.com/TiltTek/table-safety-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/table-safety-bundle)) — Les outils de sécurité dans Symfony, avec modèles de séance zéro
@@ -457,18 +461,22 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 - [`tilttek/table-rules`](https://github.com/TiltTek/table-rules) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/table-rules)) — Les règles maison écrites et acceptées, et les variantes qu'une table choisit
 - [`tilttek/spotlight`](https://github.com/TiltTek/spotlight) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/spotlight)) — Partager le temps de jeu et voir qui attend son tour
 - [`tilttek/initiative-cards`](https://github.com/TiltTek/initiative-cards) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/initiative-cards)) — Le suivi d'initiative en cartes
+- [`tilttek/gm-screen`](https://github.com/TiltTek/gm-screen) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/gm-screen)) — L'écran du meneur, à l'écran ou imprimé
 - [`tilttek/session-prep`](https://github.com/TiltTek/session-prep) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/session-prep)) — La préparation d'une séance : scènes, PNJ, notes
 - [`tilttek/player-knowledge`](https://github.com/TiltTek/player-knowledge) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/player-knowledge)) — Ce que savent les joueurs, séparé de ce que savent leurs personnages
 - [`tilttek/handouts`](https://github.com/TiltTek/handouts) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/handouts)) — Les documents remis aux joueurs pendant la partie
 - [`tilttek/rpg-systems`](https://github.com/TiltTek/rpg-systems) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-systems)) — Le référentiel des systèmes de jeu : caractéristiques, dés, termes
 - [`tilttek/reference-tables`](https://github.com/TiltTek/reference-tables) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/reference-tables)) — Les tables de référence d'un système
 - [`tilttek/rules-lookup`](https://github.com/TiltTek/rules-lookup) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rules-lookup)) — La recherche dans les règles d'un système, SRD compris
+- [`tilttek/flashcards`](https://github.com/TiltTek/flashcards) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/flashcards)) — Apprendre les règles d'un système par cartes à répétition espacée
 - [`tilttek/encounter`](https://github.com/TiltTek/encounter) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/encounter)) — Une rencontre composée et équilibrée selon le système
 - [`tilttek/grid`](https://github.com/TiltTek/grid) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/grid)) — Grilles carrées, hexagonales, isométriques ou absentes, alignement et DPI ; des outils, jamais une table virtuelle
-- `tilttek/gm-screen` · 🧪 en incubation — L'écran du meneur, à l'écran ou imprimé
+- [`tilttek/rpg-data-fate-core`](https://github.com/TiltTek/rpg-data-fate-core) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-data-fate-core)) — Les règles de Fate Core et Fate Accelerated, vérifiées contre le SRD officiel, avec leur mention CC BY 3.0
+- [`tilttek/rpg-data-pf2e`](https://github.com/TiltTek/rpg-data-pf2e) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-data-pf2e)) — Les jets, règles variantes, DD et budgets de rencontre de Pathfinder 2e, avec leur avis de licence ORC
+- [`tilttek/rpg-data-srd-5.1`](https://github.com/TiltTek/rpg-data-srd-5.1) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-data-srd-5.1)) — Les règles 5e du SRD 5.1, vérifiées contre le PDF officiel, avec leur mention CC BY 4.0
+- [`tilttek/rpg-data-srd-5.2`](https://github.com/TiltTek/rpg-data-srd-5.2) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-data-srd-5.2)) — Les règles 5e du SRD 5.2.1, vérifiées contre le PDF officiel, avec leur mention CC BY 4.0
 - `tilttek/gm-tips` · 🧪 en incubation — Les conseils au meneur, selon la situation
 - `tilttek/soundboard` · 🧪 en incubation — Les ambiances et les effets sonores d'une séance
-- `tilttek/flashcards` · 🧪 en incubation — Apprendre les règles d'un système par cartes à répétition espacée
 
 </details>
 
@@ -489,9 +497,10 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 </details>
 
 <details>
-<summary><b>Campagnes et mondes</b> — ✅ 9 · 🧪 8</summary>
+<summary><b>Campagnes et mondes</b> — ✅ 10 · 🧪 7</summary>
 
 - [`tilttek/session-scheduler`](https://github.com/TiltTek/session-scheduler) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/session-scheduler)) — Les séances d'une campagne : récurrence, absences, report
+- [`tilttek/campaign-wiki`](https://github.com/TiltTek/campaign-wiki) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/campaign-wiki)) — Le wiki d'une campagne et les secrets du meneur
 - [`tilttek/journal`](https://github.com/TiltTek/journal) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/journal)) — Un journal à genres : résumés de séance, journaux de personnage et de jeu solo
 - [`tilttek/factions`](https://github.com/TiltTek/factions) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/factions)) — Les factions, leur réputation et leurs horloges
 - [`tilttek/downtime`](https://github.com/TiltTek/downtime) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/downtime)) — Les activités entre deux aventures : métier, recherche, entraînement
@@ -500,7 +509,6 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 - [`tilttek/weather`](https://github.com/TiltTek/weather) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/weather)) — La météo du monde du jeu : saisons et zones climatiques, conditions qui suivent la veille, reproductible à partir d'une graine
 - [`tilttek/puzzle-builder`](https://github.com/TiltTek/puzzle-builder) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/puzzle-builder)) — Des énigmes vérifiées sur le serveur : réponses normalisées, propositions bornées, indices par paliers, graphe de déverrouillage
 - [`tilttek/journal-bundle`](https://github.com/TiltTek/journal-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/journal-bundle)) — Le journal d'une campagne dans Symfony : entrées et blocs gardés par version, exportés et effacés
-- `tilttek/campaign-wiki` · 🧪 en incubation — Le wiki d'une campagne et les secrets du meneur
 - `tilttek/campaign-stats` · 🧪 en incubation — Les statistiques d'une campagne
 - `tilttek/in-character-mail` · 🧪 en incubation — Le courrier en personnage entre les séances, lu par le meneur
 - `tilttek/legacy-campaign` · 🧪 en incubation — Les campagnes héritage et leurs changements permanents
@@ -560,15 +568,15 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 </details>
 
 <details>
-<summary><b>Grandeur nature</b> — 🧪 8</summary>
+<summary><b>Grandeur nature</b> — ✅ 4 · 🧪 4</summary>
 
+- [`tilttek/larp-economy`](https://github.com/TiltTek/larp-economy) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/larp-economy)) — La monnaie et les échanges d'un grandeur nature
+- [`tilttek/larp-crafting`](https://github.com/TiltTek/larp-crafting) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/larp-crafting)) — L'artisanat d'un grandeur nature
+- [`tilttek/larp-timeline`](https://github.com/TiltTek/larp-timeline) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/larp-timeline)) — La ligne du temps de l'univers et des événements d'un grandeur nature
+- [`tilttek/larp-rules-quiz`](https://github.com/TiltTek/larp-rules-quiz) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/larp-rules-quiz)) — Le questionnaire sur les règles avant le premier jeu
 - `tilttek/larp-characters` · 🧪 en incubation — Les personnages d'un grandeur nature et leurs fiches
 - `tilttek/larp-checkin` · 🧪 en incubation — L'accueil des joueurs sur le terrain
-- `tilttek/larp-economy` · 🧪 en incubation — La monnaie et les échanges d'un grandeur nature
-- `tilttek/larp-crafting` · 🧪 en incubation — L'artisanat d'un grandeur nature
 - `tilttek/larp-spells` · 🧪 en incubation — Les sorts d'un grandeur nature
-- `tilttek/larp-timeline` · 🧪 en incubation — La ligne du temps de l'univers et des événements d'un grandeur nature
-- `tilttek/larp-rules-quiz` · 🧪 en incubation — Le questionnaire sur les règles avant le premier jeu
 - `tilttek/larp-plots` · 🧪 en incubation — L'écriture des intrigues d'un grandeur nature, liées à ses personnages
 
 </details>
