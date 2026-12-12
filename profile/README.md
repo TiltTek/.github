@@ -91,7 +91,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 
 ✅ **released** · 🧪 **in incubation**
 
-**140 packages:** 114 released, 26 in incubation. The released packages are developed in the public monorepo
+**141 packages:** 124 released, 17 in incubation. The released packages are developed in the public monorepo
 [`tilttek`](https://github.com/TiltTek/tilttek), each split into its own read-only repository.
 
 <details>
@@ -188,46 +188,46 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 </details>
 
 <details>
-<summary><b>Characters</b> — ✅ 7 · 🧪 3</summary>
+<summary><b>Characters</b> — ✅ 8 · 🧪 2</summary>
 
 - [`tilttek/character-sheet`](https://github.com/TiltTek/character-sheet) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/character-sheet)) — Character sheets per system: computed attributes, equipment
 - [`tilttek/inventory`](https://github.com/TiltTek/inventory) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/inventory)) — A character's inventory and encumbrance
 - [`tilttek/conditions`](https://github.com/TiltTek/conditions) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/conditions)) — Conditions and effects: poisons, diseases, mutations, lost limbs
 - [`tilttek/party`](https://github.com/TiltTek/party) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/party)) — A campaign's party, what it shares, and a balanced line-up
 - [`tilttek/random-character`](https://github.com/TiltTek/random-character) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/random-character)) — A random character, ready to play
+- [`tilttek/token-maker`](https://github.com/TiltTek/token-maker) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/token-maker)) — Virtual tabletop tokens from an image
 - [`tilttek/character-retirement`](https://github.com/TiltTek/character-retirement) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/character-retirement)) — A character's retirement or death, and their memorial
 - [`tilttek/crafting`](https://github.com/TiltTek/crafting) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/crafting)) — Item recipes that combine or evolve items
-- `tilttek/token-maker` · 🧪 in incubation — Virtual tabletop tokens from an image
 - `tilttek/relationships` · 🧪 in incubation — Links between characters and NPCs, and how they evolve
 - `tilttek/polyglot` · 🧪 in incubation — The languages a character speaks and reads, and what they understand of a text
 
 </details>
 
 <details>
-<summary><b>Campaigns &amp; worlds</b> — ✅ 10 · 🧪 7</summary>
+<summary><b>Campaigns &amp; worlds</b> — ✅ 14 · 🧪 3</summary>
 
 - [`tilttek/session-scheduler`](https://github.com/TiltTek/session-scheduler) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/session-scheduler)) — Campaign sessions: recurrence, absences, rescheduling
 - [`tilttek/campaign-wiki`](https://github.com/TiltTek/campaign-wiki) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/campaign-wiki)) — A campaign wiki and the GM's secrets
 - [`tilttek/journal`](https://github.com/TiltTek/journal) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/journal)) — Journals of many kinds: session recaps, character and solo journals
+- [`tilttek/campaign-stats`](https://github.com/TiltTek/campaign-stats) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/campaign-stats)) — A campaign's statistics
 - [`tilttek/factions`](https://github.com/TiltTek/factions) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/factions)) — Factions, their reputation and their clocks
 - [`tilttek/downtime`](https://github.com/TiltTek/downtime) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/downtime)) — Downtime between adventures: crafting, research, training
+- [`tilttek/in-character-mail`](https://github.com/TiltTek/in-character-mail) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/in-character-mail)) — In-character letters between sessions, read by the GM
+- [`tilttek/pbp`](https://github.com/TiltTek/pbp) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/pbp)) — Play-by-post, in scene threads
 - [`tilttek/homebrew-hub`](https://github.com/TiltTek/homebrew-hub) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/homebrew-hub)) — House rules shared, rated and reused from table to table
 - [`tilttek/fantasy-calendar`](https://github.com/TiltTek/fantasy-calendar) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/fantasy-calendar)) — Fantasy calendars
 - [`tilttek/weather`](https://github.com/TiltTek/weather) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/weather)) — In-world weather: seasons and climate zones, conditions that follow the day before, reproducible from a seed
+- [`tilttek/travel`](https://github.com/TiltTek/travel) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/travel)) — Journeys, their duration and their hazards
 - [`tilttek/puzzle-builder`](https://github.com/TiltTek/puzzle-builder) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/puzzle-builder)) — Puzzles checked on the server: normalised answers, bounded guesses, tiered hints, an unlock graph
 - [`tilttek/journal-bundle`](https://github.com/TiltTek/journal-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/journal-bundle)) — A campaign's journal in Symfony: entries and blocks stored at a version, exported and erased
-- `tilttek/campaign-stats` · 🧪 in incubation — A campaign's statistics
-- `tilttek/in-character-mail` · 🧪 in incubation — In-character letters between sessions, read by the GM
 - `tilttek/legacy-campaign` · 🧪 in incubation — Legacy campaigns and their permanent changes
 - `tilttek/west-marches` · 🧪 in incubation — Open campaigns with several GMs and changing tables
-- `tilttek/pbp` · 🧪 in incubation — Play-by-post, in scene threads
-- `tilttek/travel` · 🧪 in incubation — Journeys, their duration and their hazards
 - `tilttek/player-handbook` · 🧪 in incubation — A campaign's player handbook
 
 </details>
 
 <details>
-<summary><b>Finding players &amp; game nights</b> — ✅ 7 · 🧪 1</summary>
+<summary><b>Finding players &amp; game nights</b> — ✅ 7 · 🧪 2</summary>
 
 - [`tilttek/game-catalog`](https://github.com/TiltTek/game-catalog) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/game-catalog)) — One game catalogue each site switches on: BoardGameGeek, RPGGeek, manual entries, errata
 - [`tilttek/game-night`](https://github.com/TiltTek/game-night) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/game-night)) — Game nights for a club or a shop: tables, games, sign-ups
@@ -237,52 +237,53 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 - [`tilttek/play-log`](https://github.com/TiltTek/play-log) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/play-log)) — A log of games played, players anonymous by default
 - [`tilttek/rating`](https://github.com/TiltTek/rating) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rating)) — Per-game Elo rating, private by default, with an unrated friendly mode
 - `tilttek/looking-for-group` · 🧪 in incubation — Find players by system, by place or online
+- `tilttek/looking-for-group-bundle` · 🧪 in incubation — Looking for group in a Symfony application: posts and searches of tables on top of matchmaking-bundle, with details and application messages kept in Doctrine DBAL
 
 </details>
 
 <details>
-<summary><b>Games &amp; contests</b> — ✅ 11 · 🧪 4</summary>
+<summary><b>Games &amp; contests</b> — ✅ 14 · 🧪 1</summary>
 
 - [`tilttek/quiz`](https://github.com/TiltTek/quiz) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/quiz)) — Quizzes: questions, timer, score
 - [`tilttek/bingo`](https://github.com/TiltTek/bingo) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/bingo)) — Bingo with cards drawn from a server secret, printed cards that can be verified
 - [`tilttek/mini-games`](https://github.com/TiltTek/mini-games) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/mini-games)) — Small games played on the site
 - [`tilttek/tavern-games`](https://github.com/TiltTek/tavern-games) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/tavern-games)) — Tavern games from a game world, playable online
 - [`tilttek/escape-room`](https://github.com/TiltTek/escape-room) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/escape-room)) — Escape rooms: chained puzzles, hints, timer
+- [`tilttek/murder-mystery`](https://github.com/TiltTek/murder-mystery) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/murder-mystery)) — Murder-mystery nights: roles, clues, reveal
+- [`tilttek/cosplay-contest`](https://github.com/TiltTek/cosplay-contest) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/cosplay-contest)) — Cosplay contests: entries, walk-on, jury and public vote
+- [`tilttek/cosplay-progress`](https://github.com/TiltTek/cosplay-progress) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/cosplay-progress)) — A costume's build log, step by step
 - [`tilttek/score-sheets`](https://github.com/TiltTek/score-sheets) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/score-sheets)) — Score sheets
 - [`tilttek/deck-builder`](https://github.com/TiltTek/deck-builder) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/deck-builder)) — Card decks built to a format's declared rules, every breach readable, no publisher catalogue
 - [`tilttek/game-engine`](https://github.com/TiltTek/game-engine) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/game-engine)) — Turn-based games as a move log, randomness committed in advance, replay
 - [`tilttek/game-engine-bundle`](https://github.com/TiltTek/game-engine-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/game-engine-bundle)) — Game tables in Symfony: opaque seats, DBAL, a lock, private Mercure
 - [`tilttek/turn-clock`](https://github.com/TiltTek/turn-clock) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/turn-clock)) — Turn clocks: initial time, time per move, moves per day
 - [`tilttek/escape-room-bundle`](https://github.com/TiltTek/escape-room-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/escape-room-bundle)) — Escape rooms in Symfony: the host's console, real-time hints and bookable sessions
-- `tilttek/murder-mystery` · 🧪 in incubation — Murder-mystery nights: roles, clues, reveal
-- `tilttek/cosplay-contest` · 🧪 in incubation — Cosplay contests: entries, walk-on, jury and public vote
-- `tilttek/cosplay-progress` · 🧪 in incubation — A costume's build log, step by step
 - `tilttek/jam` · 🧪 in incubation — Themed creation jams with deadlines: entries, votes and jury
 
 </details>
 
 <details>
-<summary><b>Hobbies</b> — ✅ 4 · 🧪 3</summary>
+<summary><b>Hobbies</b> — ✅ 5 · 🧪 2</summary>
 
 - [`tilttek/wargame-army`](https://github.com/TiltTek/wargame-army) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/wargame-army)) — Army lists on a generic engine, against a catalogue the application provides
+- [`tilttek/minis-tracker`](https://github.com/TiltTek/minis-tracker) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/minis-tracker)) — Track miniatures bought, built and painted
 - [`tilttek/reading-quests`](https://github.com/TiltTek/reading-quests) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/reading-quests)) — Reading quests for a book
 - [`tilttek/writing-goals`](https://github.com/TiltTek/writing-goals) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/writing-goals)) — An author's writing goals: a plan that bends to the days they write, and no streak to break
 - [`tilttek/reading-quests-bundle`](https://github.com/TiltTek/reading-quests-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/reading-quests-bundle)) — Reading quests in Symfony: each reader's place in a book, pages or minutes counted once, yearly goals
-- `tilttek/minis-tracker` · 🧪 in incubation — Track miniatures bought, built and painted
 - `tilttek/paint-recipes` · 🧪 in incubation — Miniature paint recipes: colours, steps, photos
 - `tilttek/geocache-quests` · 🧪 in incubation — Geocache quests
 
 </details>
 
 <details>
-<summary><b>Live-action role-play</b> — ✅ 4 · 🧪 4</summary>
+<summary><b>Live-action role-play</b> — ✅ 5 · 🧪 3</summary>
 
+- [`tilttek/larp-checkin`](https://github.com/TiltTek/larp-checkin) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/larp-checkin)) — Player check-in on site
 - [`tilttek/larp-economy`](https://github.com/TiltTek/larp-economy) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/larp-economy)) — A LARP's currency and trade
 - [`tilttek/larp-crafting`](https://github.com/TiltTek/larp-crafting) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/larp-crafting)) — LARP crafting
 - [`tilttek/larp-timeline`](https://github.com/TiltTek/larp-timeline) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/larp-timeline)) — The timeline of a LARP's world and events
 - [`tilttek/larp-rules-quiz`](https://github.com/TiltTek/larp-rules-quiz) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/larp-rules-quiz)) — A rules quiz before the first game
 - `tilttek/larp-characters` · 🧪 in incubation — LARP characters and their sheets
-- `tilttek/larp-checkin` · 🧪 in incubation — Player check-in on site
 - `tilttek/larp-spells` · 🧪 in incubation — LARP spells
 - `tilttek/larp-plots` · 🧪 in incubation — Writing a LARP's plots, linked to its characters
 
@@ -384,7 +385,7 @@ probabilités, et les classements se font sur accord.
 
 ✅ **publié** · 🧪 **en incubation**
 
-**140 paquets :** 114 publiés, 26 en incubation. Les paquets publiés sont développés dans
+**141 paquets :** 124 publiés, 17 en incubation. Les paquets publiés sont développés dans
 le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés chacun dans son propre dépôt en lecture seule.
 
 <details>
@@ -481,46 +482,46 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 </details>
 
 <details>
-<summary><b>Personnages</b> — ✅ 7 · 🧪 3</summary>
+<summary><b>Personnages</b> — ✅ 8 · 🧪 2</summary>
 
 - [`tilttek/character-sheet`](https://github.com/TiltTek/character-sheet) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/character-sheet)) — La fiche de personnage selon le système : caractéristiques calculées, équipement
 - [`tilttek/inventory`](https://github.com/TiltTek/inventory) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/inventory)) — L'inventaire d'un personnage et son encombrement
 - [`tilttek/conditions`](https://github.com/TiltTek/conditions) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/conditions)) — Les états et les effets : poisons, maladies, mutations, membres perdus
 - [`tilttek/party`](https://github.com/TiltTek/party) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/party)) — Le groupe d'une campagne, ce qu'il partage, et sa composition équilibrée
 - [`tilttek/random-character`](https://github.com/TiltTek/random-character) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/random-character)) — Le personnage tiré au hasard, prêt à jouer
+- [`tilttek/token-maker`](https://github.com/TiltTek/token-maker) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/token-maker)) — Les jetons de table virtuelle tirés d'une image
 - [`tilttek/character-retirement`](https://github.com/TiltTek/character-retirement) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/character-retirement)) — La retraite ou la mort d'un personnage, et son mémorial
 - [`tilttek/crafting`](https://github.com/TiltTek/crafting) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/crafting)) — Les recettes d'objets qui combinent ou font évoluer des objets
-- `tilttek/token-maker` · 🧪 en incubation — Les jetons de table virtuelle tirés d'une image
 - `tilttek/relationships` · 🧪 en incubation — Les liens entre personnages et PNJ, et leur évolution
 - `tilttek/polyglot` · 🧪 en incubation — Les langues qu'un personnage parle et lit, et ce qu'il comprend d'un texte
 
 </details>
 
 <details>
-<summary><b>Campagnes et mondes</b> — ✅ 10 · 🧪 7</summary>
+<summary><b>Campagnes et mondes</b> — ✅ 14 · 🧪 3</summary>
 
 - [`tilttek/session-scheduler`](https://github.com/TiltTek/session-scheduler) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/session-scheduler)) — Les séances d'une campagne : récurrence, absences, report
 - [`tilttek/campaign-wiki`](https://github.com/TiltTek/campaign-wiki) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/campaign-wiki)) — Le wiki d'une campagne et les secrets du meneur
 - [`tilttek/journal`](https://github.com/TiltTek/journal) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/journal)) — Un journal à genres : résumés de séance, journaux de personnage et de jeu solo
+- [`tilttek/campaign-stats`](https://github.com/TiltTek/campaign-stats) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/campaign-stats)) — Les statistiques d'une campagne
 - [`tilttek/factions`](https://github.com/TiltTek/factions) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/factions)) — Les factions, leur réputation et leurs horloges
 - [`tilttek/downtime`](https://github.com/TiltTek/downtime) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/downtime)) — Les activités entre deux aventures : métier, recherche, entraînement
+- [`tilttek/in-character-mail`](https://github.com/TiltTek/in-character-mail) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/in-character-mail)) — Le courrier en personnage entre les séances, lu par le meneur
+- [`tilttek/pbp`](https://github.com/TiltTek/pbp) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/pbp)) — La partie par messages, en fils de scène
 - [`tilttek/homebrew-hub`](https://github.com/TiltTek/homebrew-hub) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/homebrew-hub)) — Les règles maison partagées, notées et reprises d'une table à l'autre
 - [`tilttek/fantasy-calendar`](https://github.com/TiltTek/fantasy-calendar) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/fantasy-calendar)) — Les calendriers imaginaires
 - [`tilttek/weather`](https://github.com/TiltTek/weather) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/weather)) — La météo du monde du jeu : saisons et zones climatiques, conditions qui suivent la veille, reproductible à partir d'une graine
+- [`tilttek/travel`](https://github.com/TiltTek/travel) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/travel)) — Les voyages, leurs durées et leurs aléas
 - [`tilttek/puzzle-builder`](https://github.com/TiltTek/puzzle-builder) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/puzzle-builder)) — Des énigmes vérifiées sur le serveur : réponses normalisées, propositions bornées, indices par paliers, graphe de déverrouillage
 - [`tilttek/journal-bundle`](https://github.com/TiltTek/journal-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/journal-bundle)) — Le journal d'une campagne dans Symfony : entrées et blocs gardés par version, exportés et effacés
-- `tilttek/campaign-stats` · 🧪 en incubation — Les statistiques d'une campagne
-- `tilttek/in-character-mail` · 🧪 en incubation — Le courrier en personnage entre les séances, lu par le meneur
 - `tilttek/legacy-campaign` · 🧪 en incubation — Les campagnes héritage et leurs changements permanents
 - `tilttek/west-marches` · 🧪 en incubation — Les campagnes ouvertes à plusieurs meneurs et à des tables changeantes
-- `tilttek/pbp` · 🧪 en incubation — La partie par messages, en fils de scène
-- `tilttek/travel` · 🧪 en incubation — Les voyages, leurs durées et leurs aléas
 - `tilttek/player-handbook` · 🧪 en incubation — Le manuel du joueur d'une campagne
 
 </details>
 
 <details>
-<summary><b>Trouver des joueurs et soirées de jeux</b> — ✅ 7 · 🧪 1</summary>
+<summary><b>Trouver des joueurs et soirées de jeux</b> — ✅ 7 · 🧪 2</summary>
 
 - [`tilttek/game-catalog`](https://github.com/TiltTek/game-catalog) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/game-catalog)) — Un catalogue de jeux unique que chaque site active : BoardGameGeek, RPGGeek, saisie, errata
 - [`tilttek/game-night`](https://github.com/TiltTek/game-night) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/game-night)) — Les soirées de jeux d'un club ou d'une boutique : tables, jeux, inscriptions
@@ -530,52 +531,53 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 - [`tilttek/play-log`](https://github.com/TiltTek/play-log) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/play-log)) — Le journal des parties jouées, aux joueurs anonymes par défaut
 - [`tilttek/rating`](https://github.com/TiltTek/rating) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rating)) — Le classement Elo par jeu, privé par défaut, avec un mode amical sans cote
 - `tilttek/looking-for-group` · 🧪 en incubation — Trouver des joueurs par système, par lieu ou en ligne
+- `tilttek/looking-for-group-bundle` · 🧪 en incubation — Recherche de groupe dans une application Symfony : annonces et recherches de tables sur matchmaking-bundle, avec les détails et les messages de candidature gardés dans Doctrine DBAL
 
 </details>
 
 <details>
-<summary><b>Jeux et concours</b> — ✅ 11 · 🧪 4</summary>
+<summary><b>Jeux et concours</b> — ✅ 14 · 🧪 1</summary>
 
 - [`tilttek/quiz`](https://github.com/TiltTek/quiz) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/quiz)) — Les jeux-questionnaires : questions, minuterie, score
 - [`tilttek/bingo`](https://github.com/TiltTek/bingo) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/bingo)) — Le bingo aux cartes tirées d'un secret du serveur, cartes imprimées vérifiables
 - [`tilttek/mini-games`](https://github.com/TiltTek/mini-games) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/mini-games)) — Les petits jeux qui se jouent dans le site
 - [`tilttek/tavern-games`](https://github.com/TiltTek/tavern-games) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/tavern-games)) — Les jeux de taverne d'un univers de jeu, jouables en ligne
 - [`tilttek/escape-room`](https://github.com/TiltTek/escape-room) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/escape-room)) — Les jeux d'évasion : énigmes enchaînées, indices, chronomètre
+- [`tilttek/murder-mystery`](https://github.com/TiltTek/murder-mystery) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/murder-mystery)) — Les soirées meurtre et mystère : rôles, indices, révélation
+- [`tilttek/cosplay-contest`](https://github.com/TiltTek/cosplay-contest) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/cosplay-contest)) — Le concours de costumes : inscriptions, passage, jury et vote du public
+- [`tilttek/cosplay-progress`](https://github.com/TiltTek/cosplay-progress) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/cosplay-progress)) — Le journal d'un costume en cours, étape par étape
 - [`tilttek/score-sheets`](https://github.com/TiltTek/score-sheets) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/score-sheets)) — Les feuilles de score
 - [`tilttek/deck-builder`](https://github.com/TiltTek/deck-builder) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/deck-builder)) — Des paquets de cartes selon les règles déclarées d'un format, chaque infraction lisible, sans catalogue d'éditeur
 - [`tilttek/game-engine`](https://github.com/TiltTek/game-engine) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/game-engine)) — Des jeux au tour par tour en journal de coups, hasard engagé d'avance, rejeu
 - [`tilttek/game-engine-bundle`](https://github.com/TiltTek/game-engine-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/game-engine-bundle)) — Des tables de jeu dans Symfony : sièges opaques, DBAL, verrou, Mercure privé
 - [`tilttek/turn-clock`](https://github.com/TiltTek/turn-clock) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/turn-clock)) — Les horloges de tour : temps initial, temps par coup, coups par jour
 - [`tilttek/escape-room-bundle`](https://github.com/TiltTek/escape-room-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/escape-room-bundle)) — Les jeux d'évasion dans Symfony : la console de l'animateur, les indices en temps réel et les séances réservables
-- `tilttek/murder-mystery` · 🧪 en incubation — Les soirées meurtre et mystère : rôles, indices, révélation
-- `tilttek/cosplay-contest` · 🧪 en incubation — Le concours de costumes : inscriptions, passage, jury et vote du public
-- `tilttek/cosplay-progress` · 🧪 en incubation — Le journal d'un costume en cours, étape par étape
 - `tilttek/jam` · 🧪 en incubation — Les concours de création à thème et à échéance : soumissions, votes et jury
 
 </details>
 
 <details>
-<summary><b>Loisirs</b> — ✅ 4 · 🧪 3</summary>
+<summary><b>Loisirs</b> — ✅ 5 · 🧪 2</summary>
 
 - [`tilttek/wargame-army`](https://github.com/TiltTek/wargame-army) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/wargame-army)) — Des listes d'armée sur un moteur générique, contre un catalogue que fournit l'application
+- [`tilttek/minis-tracker`](https://github.com/TiltTek/minis-tracker) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/minis-tracker)) — Le suivi des figurines achetées, montées et peintes
 - [`tilttek/reading-quests`](https://github.com/TiltTek/reading-quests) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/reading-quests)) — Les quêtes de lecture d'un livre
 - [`tilttek/writing-goals`](https://github.com/TiltTek/writing-goals) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/writing-goals)) — Les objectifs d'écriture d'un auteur : un plan qui suit les jours où il écrit, sans série à briser
 - [`tilttek/reading-quests-bundle`](https://github.com/TiltTek/reading-quests-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/reading-quests-bundle)) — Les quêtes de lecture dans Symfony : la place de chaque lecteur dans un livre, pages ou minutes comptées une fois, objectifs annuels
-- `tilttek/minis-tracker` · 🧪 en incubation — Le suivi des figurines achetées, montées et peintes
 - `tilttek/paint-recipes` · 🧪 en incubation — Les recettes de peinture des figurines : couleurs, étapes, photos
 - `tilttek/geocache-quests` · 🧪 en incubation — Les quêtes de géocache
 
 </details>
 
 <details>
-<summary><b>Grandeur nature</b> — ✅ 4 · 🧪 4</summary>
+<summary><b>Grandeur nature</b> — ✅ 5 · 🧪 3</summary>
 
+- [`tilttek/larp-checkin`](https://github.com/TiltTek/larp-checkin) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/larp-checkin)) — L'accueil des joueurs sur le terrain
 - [`tilttek/larp-economy`](https://github.com/TiltTek/larp-economy) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/larp-economy)) — La monnaie et les échanges d'un grandeur nature
 - [`tilttek/larp-crafting`](https://github.com/TiltTek/larp-crafting) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/larp-crafting)) — L'artisanat d'un grandeur nature
 - [`tilttek/larp-timeline`](https://github.com/TiltTek/larp-timeline) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/larp-timeline)) — La ligne du temps de l'univers et des événements d'un grandeur nature
 - [`tilttek/larp-rules-quiz`](https://github.com/TiltTek/larp-rules-quiz) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/larp-rules-quiz)) — Le questionnaire sur les règles avant le premier jeu
 - `tilttek/larp-characters` · 🧪 en incubation — Les personnages d'un grandeur nature et leurs fiches
-- `tilttek/larp-checkin` · 🧪 en incubation — L'accueil des joueurs sur le terrain
 - `tilttek/larp-spells` · 🧪 en incubation — Les sorts d'un grandeur nature
 - `tilttek/larp-plots` · 🧪 en incubation — L'écriture des intrigues d'un grandeur nature, liées à ses personnages
 
