@@ -91,7 +91,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 
 ✅ **released** · 🧪 **in incubation**
 
-**141 packages:** 124 released, 17 in incubation. The released packages are developed in the public monorepo
+**141 packages:** 125 released, 16 in incubation. The released packages are developed in the public monorepo
 [`tilttek`](https://github.com/TiltTek/tilttek), each split into its own read-only repository.
 
 <details>
@@ -204,7 +204,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 </details>
 
 <details>
-<summary><b>Campaigns &amp; worlds</b> — ✅ 14 · 🧪 3</summary>
+<summary><b>Campaigns &amp; worlds</b> — ✅ 15 · 🧪 2</summary>
 
 - [`tilttek/session-scheduler`](https://github.com/TiltTek/session-scheduler) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/session-scheduler)) — Campaign sessions: recurrence, absences, rescheduling
 - [`tilttek/campaign-wiki`](https://github.com/TiltTek/campaign-wiki) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/campaign-wiki)) — A campaign wiki and the GM's secrets
@@ -219,10 +219,10 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 - [`tilttek/weather`](https://github.com/TiltTek/weather) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/weather)) — In-world weather: seasons and climate zones, conditions that follow the day before, reproducible from a seed
 - [`tilttek/travel`](https://github.com/TiltTek/travel) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/travel)) — Journeys, their duration and their hazards
 - [`tilttek/puzzle-builder`](https://github.com/TiltTek/puzzle-builder) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/puzzle-builder)) — Puzzles checked on the server: normalised answers, bounded guesses, tiered hints, an unlock graph
+- [`tilttek/player-handbook`](https://github.com/TiltTek/player-handbook) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/player-handbook)) — A campaign's player handbook
 - [`tilttek/journal-bundle`](https://github.com/TiltTek/journal-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/journal-bundle)) — A campaign's journal in Symfony: entries and blocks stored at a version, exported and erased
 - `tilttek/legacy-campaign` · 🧪 in incubation — Legacy campaigns and their permanent changes
 - `tilttek/west-marches` · 🧪 in incubation — Open campaigns with several GMs and changing tables
-- `tilttek/player-handbook` · 🧪 in incubation — A campaign's player handbook
 
 </details>
 
@@ -385,7 +385,7 @@ probabilités, et les classements se font sur accord.
 
 ✅ **publié** · 🧪 **en incubation**
 
-**141 paquets :** 124 publiés, 17 en incubation. Les paquets publiés sont développés dans
+**141 paquets :** 125 publiés, 16 en incubation. Les paquets publiés sont développés dans
 le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés chacun dans son propre dépôt en lecture seule.
 
 <details>
@@ -498,7 +498,7 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 </details>
 
 <details>
-<summary><b>Campagnes et mondes</b> — ✅ 14 · 🧪 3</summary>
+<summary><b>Campagnes et mondes</b> — ✅ 15 · 🧪 2</summary>
 
 - [`tilttek/session-scheduler`](https://github.com/TiltTek/session-scheduler) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/session-scheduler)) — Les séances d'une campagne : récurrence, absences, report
 - [`tilttek/campaign-wiki`](https://github.com/TiltTek/campaign-wiki) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/campaign-wiki)) — Le wiki d'une campagne et les secrets du meneur
@@ -513,10 +513,10 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 - [`tilttek/weather`](https://github.com/TiltTek/weather) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/weather)) — La météo du monde du jeu : saisons et zones climatiques, conditions qui suivent la veille, reproductible à partir d'une graine
 - [`tilttek/travel`](https://github.com/TiltTek/travel) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/travel)) — Les voyages, leurs durées et leurs aléas
 - [`tilttek/puzzle-builder`](https://github.com/TiltTek/puzzle-builder) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/puzzle-builder)) — Des énigmes vérifiées sur le serveur : réponses normalisées, propositions bornées, indices par paliers, graphe de déverrouillage
+- [`tilttek/player-handbook`](https://github.com/TiltTek/player-handbook) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/player-handbook)) — Le manuel du joueur d'une campagne
 - [`tilttek/journal-bundle`](https://github.com/TiltTek/journal-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/journal-bundle)) — Le journal d'une campagne dans Symfony : entrées et blocs gardés par version, exportés et effacés
 - `tilttek/legacy-campaign` · 🧪 en incubation — Les campagnes héritage et leurs changements permanents
 - `tilttek/west-marches` · 🧪 en incubation — Les campagnes ouvertes à plusieurs meneurs et à des tables changeantes
-- `tilttek/player-handbook` · 🧪 en incubation — Le manuel du joueur d'une campagne
 
 </details>
 
