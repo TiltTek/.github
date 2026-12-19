@@ -91,11 +91,11 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 
 ✅ **released** · 🧪 **in incubation**
 
-**141 packages:** 125 released, 16 in incubation. The released packages are developed in the public monorepo
+**142 packages:** 128 released, 14 in incubation. The released packages are developed in the public monorepo
 [`tilttek`](https://github.com/TiltTek/tilttek), each split into its own read-only repository.
 
 <details>
-<summary><b>Gamification core</b> — ✅ 34 · 🧪 2</summary>
+<summary><b>Gamification core</b> — ✅ 35 · 🧪 1</summary>
 
 - [`tilttek/activity`](https://github.com/TiltTek/activity) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/activity)) — The common entry: member activity recorded once, its totals and replayable projections
 - [`tilttek/activity-bundle`](https://github.com/TiltTek/activity-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/activity-bundle)) — Activity recording in Symfony, with optional asynchronous projections
@@ -129,10 +129,10 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 - [`tilttek/celebrations`](https://github.com/TiltTek/celebrations) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/celebrations)) — A rewards box that receives every package's achievements and shows each once
 - [`tilttek/bounties`](https://github.com/TiltTek/bounties) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/bounties)) — Playful bounties prepaid in points, time-limited, never in money
 - [`tilttek/friend-challenges`](https://github.com/TiltTek/friend-challenges) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/friend-challenges)) — Member-made challenges, between friends too, with a points prize held in escrow
+- [`tilttek/play-insights-bundle`](https://github.com/TiltTek/play-insights-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/play-insights-bundle)) — Play measures shared by quests and progression, in aggregate
 - [`tilttek/advent-calendar-bundle`](https://github.com/TiltTek/advent-calendar-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/advent-calendar-bundle)) — Advent calendars in Symfony: a box a day, a screen that works without JavaScript
 - [`tilttek/sets-bundle`](https://github.com/TiltTek/sets-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/sets-bundle)) — The sets of tilttek/sets in Symfony, undelivered completions told again by a command, a message and a schedule
 - `tilttek/gamification-insights` · 🧪 in incubation — An aggregated, anonymous dashboard to balance gamification
-- `tilttek/play-insights-bundle` · 🧪 in incubation — Play measures shared by quests and progression, in aggregate
 
 </details>
 
@@ -147,8 +147,8 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 - [`tilttek/dice-probability-bundle`](https://github.com/TiltTek/dice-probability-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/dice-probability-bundle)) — Dice statistics as tables and charts in Live Components
 - [`tilttek/loot-tables`](https://github.com/TiltTek/loot-tables) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/loot-tables)) — Loot tables that declare their dice, drawn verifiably once (provisional name)
 - [`tilttek/loot-tables-bundle`](https://github.com/TiltTek/loot-tables-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/loot-tables-bundle)) — Loot tables in Symfony, with published commitments to the draws
-- [`tilttek/accessible-dice`](https://github.com/TiltTek/accessible-dice) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/accessible-dice)) — Dice read without seeing colours or aiming at small buttons, announced to screen readers
-- [`tilttek/dice-tower`](https://github.com/TiltTek/dice-tower) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/dice-tower)) — A table's shared dice tower: every roll seen by all, in order
+- [`tilttek/accessible-dice-bundle`](https://github.com/TiltTek/accessible-dice-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/accessible-dice-bundle)) — Dice read without seeing colours or aiming at small buttons, announced to screen readers
+- [`tilttek/dice-tower-bundle`](https://github.com/TiltTek/dice-tower-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/dice-tower-bundle)) — A table's shared dice tower: every roll seen by all, in order
 - [`tilttek/secret-rolls`](https://github.com/TiltTek/secret-rolls) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/secret-rolls)) — Hidden GM rolls, committed in advance and verifiable after the reveal
 - [`tilttek/dice-jail`](https://github.com/TiltTek/dice-jail) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/dice-jail)) — Dice jail for unlucky dice, and the statistics behind it
 - [`tilttek/dice-skins`](https://github.com/TiltTek/dice-skins) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/dice-skins)) — The look of a member's dice
@@ -160,7 +160,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 </details>
 
 <details>
-<summary><b>At the table</b> — ✅ 20 · 🧪 2</summary>
+<summary><b>At the table</b> — ✅ 21 · 🧪 2</summary>
 
 - [`tilttek/table-safety`](https://github.com/TiltTek/table-safety) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/table-safety)) — Safety tools for tabletop games: lines and veils, anonymous signals, credits
 - [`tilttek/table-safety-bundle`](https://github.com/TiltTek/table-safety-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/table-safety-bundle)) — Safety tools in Symfony, with session-zero templates
@@ -172,6 +172,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 - [`tilttek/session-prep`](https://github.com/TiltTek/session-prep) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/session-prep)) — Session preparation: scenes, NPCs, notes
 - [`tilttek/player-knowledge`](https://github.com/TiltTek/player-knowledge) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/player-knowledge)) — What players know, kept apart from what their characters know
 - [`tilttek/handouts`](https://github.com/TiltTek/handouts) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/handouts)) — Handouts given to players during play
+- [`tilttek/soundboard`](https://github.com/TiltTek/soundboard) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/soundboard)) — Ambiences and sound effects for a session
 - [`tilttek/rpg-systems`](https://github.com/TiltTek/rpg-systems) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-systems)) — A registry of game systems: attributes, dice, terms
 - [`tilttek/reference-tables`](https://github.com/TiltTek/reference-tables) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/reference-tables)) — A system's reference tables
 - [`tilttek/rules-lookup`](https://github.com/TiltTek/rules-lookup) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rules-lookup)) — Search a system's rules, SRDs included
@@ -183,7 +184,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 - [`tilttek/rpg-data-srd-5.1`](https://github.com/TiltTek/rpg-data-srd-5.1) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-data-srd-5.1)) — The 5e rules of the SRD 5.1, checked against the official PDF, with their CC BY 4.0 credit
 - [`tilttek/rpg-data-srd-5.2`](https://github.com/TiltTek/rpg-data-srd-5.2) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-data-srd-5.2)) — The 5e rules of the SRD 5.2.1, checked against the official PDF, with their CC BY 4.0 credit
 - `tilttek/gm-tips` · 🧪 in incubation — Tips for the GM, by situation
-- `tilttek/soundboard` · 🧪 in incubation — Ambiences and sound effects for a session
+- `tilttek/soundboard-bundle` · 🧪 in incubation — A table's soundboard: a player in each browser and the game master's remote, live through Mercure
 
 </details>
 
@@ -276,14 +277,14 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 </details>
 
 <details>
-<summary><b>Live-action role-play</b> — ✅ 5 · 🧪 3</summary>
+<summary><b>Live-action role-play</b> — ✅ 6 · 🧪 2</summary>
 
+- [`tilttek/larp-characters`](https://github.com/TiltTek/larp-characters) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/larp-characters)) — LARP characters and their sheets
 - [`tilttek/larp-checkin`](https://github.com/TiltTek/larp-checkin) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/larp-checkin)) — Player check-in on site
 - [`tilttek/larp-economy`](https://github.com/TiltTek/larp-economy) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/larp-economy)) — A LARP's currency and trade
 - [`tilttek/larp-crafting`](https://github.com/TiltTek/larp-crafting) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/larp-crafting)) — LARP crafting
 - [`tilttek/larp-timeline`](https://github.com/TiltTek/larp-timeline) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/larp-timeline)) — The timeline of a LARP's world and events
 - [`tilttek/larp-rules-quiz`](https://github.com/TiltTek/larp-rules-quiz) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/larp-rules-quiz)) — A rules quiz before the first game
-- `tilttek/larp-characters` · 🧪 in incubation — LARP characters and their sheets
 - `tilttek/larp-spells` · 🧪 in incubation — LARP spells
 - `tilttek/larp-plots` · 🧪 in incubation — Writing a LARP's plots, linked to its characters
 
@@ -385,11 +386,11 @@ probabilités, et les classements se font sur accord.
 
 ✅ **publié** · 🧪 **en incubation**
 
-**141 paquets :** 125 publiés, 16 en incubation. Les paquets publiés sont développés dans
+**142 paquets :** 128 publiés, 14 en incubation. Les paquets publiés sont développés dans
 le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés chacun dans son propre dépôt en lecture seule.
 
 <details>
-<summary><b>Cœur de la ludification</b> — ✅ 34 · 🧪 2</summary>
+<summary><b>Cœur de la ludification</b> — ✅ 35 · 🧪 1</summary>
 
 - [`tilttek/activity`](https://github.com/TiltTek/activity) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/activity)) — L'entrée commune : l'activité d'un membre enregistrée une fois, ses totaux et ses projections rejouables
 - [`tilttek/activity-bundle`](https://github.com/TiltTek/activity-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/activity-bundle)) — L'enregistrement de l'activité dans Symfony, avec projections asynchrones facultatives
@@ -423,10 +424,10 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 - [`tilttek/celebrations`](https://github.com/TiltTek/celebrations) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/celebrations)) — La boîte des récompenses, qui reçoit les réussites de chaque paquet et montre chacune une fois
 - [`tilttek/bounties`](https://github.com/TiltTek/bounties) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/bounties)) — Les primes ludiques prépayées en points, limitées dans le temps, jamais en argent
 - [`tilttek/friend-challenges`](https://github.com/TiltTek/friend-challenges) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/friend-challenges)) — Les défis créés par les membres, entre amis aussi, avec un prix en points gardé en dépôt
+- [`tilttek/play-insights-bundle`](https://github.com/TiltTek/play-insights-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/play-insights-bundle)) — Les mesures de jeu partagées par les quêtes et la progression, en agrégat
 - [`tilttek/advent-calendar-bundle`](https://github.com/TiltTek/advent-calendar-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/advent-calendar-bundle)) — Les calendriers de l'Avent dans Symfony : une case par jour, un écran qui fonctionne sans JavaScript
 - [`tilttek/sets-bundle`](https://github.com/TiltTek/sets-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/sets-bundle)) — Les ensembles de tilttek/sets dans Symfony, les achèvements non livrés redits par une commande, un message et un horaire
 - `tilttek/gamification-insights` · 🧪 en incubation — Un tableau de bord agrégé et anonyme pour équilibrer la ludification
-- `tilttek/play-insights-bundle` · 🧪 en incubation — Les mesures de jeu partagées par les quêtes et la progression, en agrégat
 
 </details>
 
@@ -441,8 +442,8 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 - [`tilttek/dice-probability-bundle`](https://github.com/TiltTek/dice-probability-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/dice-probability-bundle)) — Les statistiques des dés en tableaux et graphiques en Live Component
 - [`tilttek/loot-tables`](https://github.com/TiltTek/loot-tables) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/loot-tables)) — Des tables de butin qui déclarent leurs dés, tirées de façon vérifiable une seule fois (nom provisoire)
 - [`tilttek/loot-tables-bundle`](https://github.com/TiltTek/loot-tables-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/loot-tables-bundle)) — Les tables de butin dans Symfony, avec les engagements publiés des tirages
-- [`tilttek/accessible-dice`](https://github.com/TiltTek/accessible-dice) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/accessible-dice)) — Des dés lisibles sans voir les couleurs ni viser de petits boutons, annoncés aux lecteurs d'écran
-- [`tilttek/dice-tower`](https://github.com/TiltTek/dice-tower) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/dice-tower)) — La tour de dés commune d'une table : chaque jet vu par tous, dans l'ordre
+- [`tilttek/accessible-dice-bundle`](https://github.com/TiltTek/accessible-dice-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/accessible-dice-bundle)) — Des dés lisibles sans voir les couleurs ni viser de petits boutons, annoncés aux lecteurs d'écran
+- [`tilttek/dice-tower-bundle`](https://github.com/TiltTek/dice-tower-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/dice-tower-bundle)) — La tour de dés commune d'une table : chaque jet vu par tous, dans l'ordre
 - [`tilttek/secret-rolls`](https://github.com/TiltTek/secret-rolls) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/secret-rolls)) — Les jets cachés du meneur, engagés d'avance et vérifiables après le dévoilement
 - [`tilttek/dice-jail`](https://github.com/TiltTek/dice-jail) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/dice-jail)) — La prison des dés malchanceux, et les statistiques qui la justifient
 - [`tilttek/dice-skins`](https://github.com/TiltTek/dice-skins) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/dice-skins)) — L'apparence des dés d'un membre
@@ -454,7 +455,7 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 </details>
 
 <details>
-<summary><b>À la table</b> — ✅ 20 · 🧪 2</summary>
+<summary><b>À la table</b> — ✅ 21 · 🧪 2</summary>
 
 - [`tilttek/table-safety`](https://github.com/TiltTek/table-safety) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/table-safety)) — Des outils de sécurité pour les jeux de table : lignes et voiles, signaux anonymes, crédits
 - [`tilttek/table-safety-bundle`](https://github.com/TiltTek/table-safety-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/table-safety-bundle)) — Les outils de sécurité dans Symfony, avec modèles de séance zéro
@@ -466,6 +467,7 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 - [`tilttek/session-prep`](https://github.com/TiltTek/session-prep) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/session-prep)) — La préparation d'une séance : scènes, PNJ, notes
 - [`tilttek/player-knowledge`](https://github.com/TiltTek/player-knowledge) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/player-knowledge)) — Ce que savent les joueurs, séparé de ce que savent leurs personnages
 - [`tilttek/handouts`](https://github.com/TiltTek/handouts) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/handouts)) — Les documents remis aux joueurs pendant la partie
+- [`tilttek/soundboard`](https://github.com/TiltTek/soundboard) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/soundboard)) — Les ambiances et les effets sonores d'une séance
 - [`tilttek/rpg-systems`](https://github.com/TiltTek/rpg-systems) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-systems)) — Le référentiel des systèmes de jeu : caractéristiques, dés, termes
 - [`tilttek/reference-tables`](https://github.com/TiltTek/reference-tables) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/reference-tables)) — Les tables de référence d'un système
 - [`tilttek/rules-lookup`](https://github.com/TiltTek/rules-lookup) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rules-lookup)) — La recherche dans les règles d'un système, SRD compris
@@ -477,7 +479,7 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 - [`tilttek/rpg-data-srd-5.1`](https://github.com/TiltTek/rpg-data-srd-5.1) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-data-srd-5.1)) — Les règles 5e du SRD 5.1, vérifiées contre le PDF officiel, avec leur mention CC BY 4.0
 - [`tilttek/rpg-data-srd-5.2`](https://github.com/TiltTek/rpg-data-srd-5.2) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-data-srd-5.2)) — Les règles 5e du SRD 5.2.1, vérifiées contre le PDF officiel, avec leur mention CC BY 4.0
 - `tilttek/gm-tips` · 🧪 en incubation — Les conseils au meneur, selon la situation
-- `tilttek/soundboard` · 🧪 en incubation — Les ambiances et les effets sonores d'une séance
+- `tilttek/soundboard-bundle` · 🧪 en incubation — La table de sons d'une table : un lecteur dans chaque navigateur et la télécommande du MJ, en direct par Mercure
 
 </details>
 
@@ -570,14 +572,14 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 </details>
 
 <details>
-<summary><b>Grandeur nature</b> — ✅ 5 · 🧪 3</summary>
+<summary><b>Grandeur nature</b> — ✅ 6 · 🧪 2</summary>
 
+- [`tilttek/larp-characters`](https://github.com/TiltTek/larp-characters) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/larp-characters)) — Les personnages d'un grandeur nature et leurs fiches
 - [`tilttek/larp-checkin`](https://github.com/TiltTek/larp-checkin) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/larp-checkin)) — L'accueil des joueurs sur le terrain
 - [`tilttek/larp-economy`](https://github.com/TiltTek/larp-economy) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/larp-economy)) — La monnaie et les échanges d'un grandeur nature
 - [`tilttek/larp-crafting`](https://github.com/TiltTek/larp-crafting) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/larp-crafting)) — L'artisanat d'un grandeur nature
 - [`tilttek/larp-timeline`](https://github.com/TiltTek/larp-timeline) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/larp-timeline)) — La ligne du temps de l'univers et des événements d'un grandeur nature
 - [`tilttek/larp-rules-quiz`](https://github.com/TiltTek/larp-rules-quiz) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/larp-rules-quiz)) — Le questionnaire sur les règles avant le premier jeu
-- `tilttek/larp-characters` · 🧪 en incubation — Les personnages d'un grandeur nature et leurs fiches
 - `tilttek/larp-spells` · 🧪 en incubation — Les sorts d'un grandeur nature
 - `tilttek/larp-plots` · 🧪 en incubation — L'écriture des intrigues d'un grandeur nature, liées à ses personnages
 
