@@ -91,7 +91,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 
 ✅ **released** · 🧪 **in incubation**
 
-**142 packages:** 128 released, 14 in incubation. The released packages are developed in the public monorepo
+**143 packages:** 128 released, 15 in incubation. The released packages are developed in the public monorepo
 [`tilttek`](https://github.com/TiltTek/tilttek), each split into its own read-only repository.
 
 <details>
@@ -205,7 +205,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 </details>
 
 <details>
-<summary><b>Campaigns &amp; worlds</b> — ✅ 15 · 🧪 2</summary>
+<summary><b>Campaigns &amp; worlds</b> — ✅ 15 · 🧪 3</summary>
 
 - [`tilttek/session-scheduler`](https://github.com/TiltTek/session-scheduler) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/session-scheduler)) — Campaign sessions: recurrence, absences, rescheduling
 - [`tilttek/campaign-wiki`](https://github.com/TiltTek/campaign-wiki) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/campaign-wiki)) — A campaign wiki and the GM's secrets
@@ -224,6 +224,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 - [`tilttek/journal-bundle`](https://github.com/TiltTek/journal-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/journal-bundle)) — A campaign's journal in Symfony: entries and blocks stored at a version, exported and erased
 - `tilttek/legacy-campaign` · 🧪 in incubation — Legacy campaigns and their permanent changes
 - `tilttek/west-marches` · 🧪 in incubation — Open campaigns with several GMs and changing tables
+- `tilttek/hexcrawl` · 🧪 in incubation — The land of a hex crawl shaped from a seed: relief, sea level, rivers and the climbs of a route
 
 </details>
 
@@ -386,7 +387,7 @@ probabilités, et les classements se font sur accord.
 
 ✅ **publié** · 🧪 **en incubation**
 
-**142 paquets :** 128 publiés, 14 en incubation. Les paquets publiés sont développés dans
+**143 paquets :** 128 publiés, 15 en incubation. Les paquets publiés sont développés dans
 le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés chacun dans son propre dépôt en lecture seule.
 
 <details>
@@ -500,7 +501,7 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 </details>
 
 <details>
-<summary><b>Campagnes et mondes</b> — ✅ 15 · 🧪 2</summary>
+<summary><b>Campagnes et mondes</b> — ✅ 15 · 🧪 3</summary>
 
 - [`tilttek/session-scheduler`](https://github.com/TiltTek/session-scheduler) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/session-scheduler)) — Les séances d'une campagne : récurrence, absences, report
 - [`tilttek/campaign-wiki`](https://github.com/TiltTek/campaign-wiki) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/campaign-wiki)) — Le wiki d'une campagne et les secrets du meneur
@@ -519,6 +520,7 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 - [`tilttek/journal-bundle`](https://github.com/TiltTek/journal-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/journal-bundle)) — Le journal d'une campagne dans Symfony : entrées et blocs gardés par version, exportés et effacés
 - `tilttek/legacy-campaign` · 🧪 en incubation — Les campagnes héritage et leurs changements permanents
 - `tilttek/west-marches` · 🧪 en incubation — Les campagnes ouvertes à plusieurs meneurs et à des tables changeantes
+- `tilttek/hexcrawl` · 🧪 en incubation — Le terrain d'une exploration par hexagones, tiré d'une graine : relief, niveau de la mer, rivières et montées d'un trajet
 
 </details>
 
