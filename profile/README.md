@@ -91,7 +91,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 
 ✅ **released** · 🧪 **in incubation**
 
-**144 packages:** 139 released, 5 in incubation. The released packages are developed in the public monorepo
+**155 packages:** 150 released, 5 in incubation. The released packages are developed in the public monorepo
 [`tilttek`](https://github.com/TiltTek/tilttek), each split into its own read-only repository.
 
 <details>
@@ -160,7 +160,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 </details>
 
 <details>
-<summary><b>At the table</b> — ✅ 23</summary>
+<summary><b>At the table</b> — ✅ 30</summary>
 
 - [`tilttek/table-safety`](https://github.com/TiltTek/table-safety) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/table-safety)) — Safety tools for tabletop games: lines and veils, anonymous signals, credits
 - [`tilttek/table-safety-bundle`](https://github.com/TiltTek/table-safety-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/table-safety-bundle)) — Safety tools in Symfony, with session-zero templates
@@ -185,6 +185,13 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 - [`tilttek/rpg-data-pf2e`](https://github.com/TiltTek/rpg-data-pf2e) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-data-pf2e)) — Pathfinder 2e rolls, variant rules, DCs and encounter budgets, with their ORC License notice
 - [`tilttek/rpg-data-srd-5.1`](https://github.com/TiltTek/rpg-data-srd-5.1) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-data-srd-5.1)) — The 5e rules of the SRD 5.1, checked against the official PDF, with their CC BY 4.0 credit
 - [`tilttek/rpg-data-srd-5.2`](https://github.com/TiltTek/rpg-data-srd-5.2) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-data-srd-5.2)) — The 5e rules of the SRD 5.2.1, checked against the official PDF, with their CC BY 4.0 credit
+- [`tilttek/rpg-data-firelights`](https://github.com/TiltTek/rpg-data-firelights) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-data-firelights)) — Firelights approaches, actions, Curses and card values, with the credit they require
+- [`tilttek/rpg-data-dungeon-world`](https://github.com/TiltTek/rpg-data-dungeon-world) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-data-dungeon-world)) — Dungeon World classes, moves, spells, equipment and monsters, with the credits they require
+- [`tilttek/rpg-data-charge`](https://github.com/TiltTek/rpg-data-charge) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-data-charge)) — Charge actions, dice pools, consequences and clocks, with the credits they require
+- [`tilttek/rpg-data-breathless`](https://github.com/TiltTek/rpg-data-breathless) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-data-breathless)) — Breathless skills, stepped dice, loot results and random tables, with their ORC License notice
+- [`tilttek/rpg-data-boundless`](https://github.com/TiltTek/rpg-data-boundless) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-data-boundless)) — Boundless attributes, dice pools, enemies and random tables, with their ORC License notice
+- [`tilttek/rpg-data-basic-roleplaying`](https://github.com/TiltTek/rpg-data-basic-roleplaying) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-data-basic-roleplaying)) — Basic Roleplaying characteristics, skills, professions, powers and armor, with their ORC License notice
+- [`tilttek/rpg-data-24xx`](https://github.com/TiltTek/rpg-data-24xx) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rpg-data-24xx)) — 24XX skills, dice, gear and outcomes, with the credit they require
 
 </details>
 
@@ -230,7 +237,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 </details>
 
 <details>
-<summary><b>Finding players &amp; game nights</b> — ✅ 9</summary>
+<summary><b>Finding players &amp; game nights</b> — ✅ 12</summary>
 
 - [`tilttek/game-catalog`](https://github.com/TiltTek/game-catalog) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/game-catalog)) — One game catalogue each site switches on: BoardGameGeek, RPGGeek, manual entries, errata
 - [`tilttek/looking-for-group`](https://github.com/TiltTek/looking-for-group) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/looking-for-group)) — Find players by system, by place or online
@@ -241,11 +248,14 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 - [`tilttek/play-log`](https://github.com/TiltTek/play-log) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/play-log)) — A log of games played, players anonymous by default
 - [`tilttek/rating`](https://github.com/TiltTek/rating) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/rating)) — Per-game Elo rating, private by default, with an unrated friendly mode
 - [`tilttek/looking-for-group-bundle`](https://github.com/TiltTek/looking-for-group-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/looking-for-group-bundle)) — Looking for group in a Symfony application: posts and searches of tables on top of matchmaking-bundle, with details and application messages kept in Doctrine DBAL
+- [`tilttek/play-log-bundle`](https://github.com/TiltTek/play-log-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/play-log-bundle)) — The play log in Symfony: scores and winners, seats each member confirms, and the statistics of members and groups
+- [`tilttek/game-shelf-bundle`](https://github.com/TiltTek/game-shelf-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/game-shelf-bundle)) — Game shelves in Symfony: games owned, traded and wished, collection import, and a choice of who sees them
+- [`tilttek/game-night-bundle`](https://github.com/TiltTek/game-night-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/game-night-bundle)) — Game nights in Symfony: sign-up with a guest, waiting list, tables and votes on the games the hosts plan
 
 </details>
 
 <details>
-<summary><b>Games &amp; contests</b> — ✅ 14 · 🧪 1</summary>
+<summary><b>Games &amp; contests</b> — ✅ 15 · 🧪 1</summary>
 
 - [`tilttek/quiz`](https://github.com/TiltTek/quiz) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/quiz)) — Quizzes: questions, timer, score
 - [`tilttek/bingo`](https://github.com/TiltTek/bingo) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/bingo)) — Bingo with cards drawn from a server secret, printed cards that can be verified
@@ -261,6 +271,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 - [`tilttek/game-engine-bundle`](https://github.com/TiltTek/game-engine-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/game-engine-bundle)) — Game tables in Symfony: opaque seats, DBAL, a lock, private Mercure
 - [`tilttek/turn-clock`](https://github.com/TiltTek/turn-clock) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/turn-clock)) — Turn clocks: initial time, time per move, moves per day
 - [`tilttek/escape-room-bundle`](https://github.com/TiltTek/escape-room-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/escape-room-bundle)) — Escape rooms in Symfony: the host's console, real-time hints and bookable sessions
+- [`tilttek/cosplay-contest-bundle`](https://github.com/TiltTek/cosplay-contest-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/cosplay-contest-bundle)) — Costume contests in Symfony: entries and waitlist, jury, running order, public vote by badge and awards
 - `tilttek/jam` · 🧪 in incubation — Themed creation jams with deadlines: entries, votes and jury
 
 </details>
@@ -388,7 +399,7 @@ probabilités, et les classements se font sur accord.
 
 ✅ **publié** · 🧪 **en incubation**
 
-**144 paquets :** 139 publiés, 5 en incubation. Les paquets publiés sont développés dans
+**155 paquets :** 150 publiés, 5 en incubation. Les paquets publiés sont développés dans
 le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés chacun dans son propre dépôt en lecture seule.
 
 <details>
@@ -457,7 +468,7 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 </details>
 
 <details>
-<summary><b>À la table</b> — ✅ 23</summary>
+<summary><b>À la table</b> — ✅ 30</summary>
 
 - [`tilttek/table-safety`](https://github.com/TiltTek/table-safety) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/table-safety)) — Des outils de sécurité pour les jeux de table : lignes et voiles, signaux anonymes, crédits
 - [`tilttek/table-safety-bundle`](https://github.com/TiltTek/table-safety-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/table-safety-bundle)) — Les outils de sécurité dans Symfony, avec modèles de séance zéro
@@ -482,6 +493,13 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 - [`tilttek/rpg-data-pf2e`](https://github.com/TiltTek/rpg-data-pf2e) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-data-pf2e)) — Les jets, règles variantes, DD et budgets de rencontre de Pathfinder 2e, avec leur avis de licence ORC
 - [`tilttek/rpg-data-srd-5.1`](https://github.com/TiltTek/rpg-data-srd-5.1) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-data-srd-5.1)) — Les règles 5e du SRD 5.1, vérifiées contre le PDF officiel, avec leur mention CC BY 4.0
 - [`tilttek/rpg-data-srd-5.2`](https://github.com/TiltTek/rpg-data-srd-5.2) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-data-srd-5.2)) — Les règles 5e du SRD 5.2.1, vérifiées contre le PDF officiel, avec leur mention CC BY 4.0
+- [`tilttek/rpg-data-firelights`](https://github.com/TiltTek/rpg-data-firelights) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-data-firelights)) — Les approches, actions, malédictions et valeurs de cartes de Firelights, avec la mention qu'elles exigent
+- [`tilttek/rpg-data-dungeon-world`](https://github.com/TiltTek/rpg-data-dungeon-world) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-data-dungeon-world)) — Les classes, manœuvres, sorts, équipement et monstres de Dungeon World, avec les mentions qu'ils exigent
+- [`tilttek/rpg-data-charge`](https://github.com/TiltTek/rpg-data-charge) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-data-charge)) — Les actions, réserves de dés, conséquences et horloges de Charge, avec les mentions qu'elles exigent
+- [`tilttek/rpg-data-breathless`](https://github.com/TiltTek/rpg-data-breathless) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-data-breathless)) — Les compétences, dés dégressifs, butins et tables aléatoires de Breathless, avec leur avis de licence ORC
+- [`tilttek/rpg-data-boundless`](https://github.com/TiltTek/rpg-data-boundless) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-data-boundless)) — Les attributs, réserves de dés, ennemis et tables aléatoires de Boundless, avec leur avis de licence ORC
+- [`tilttek/rpg-data-basic-roleplaying`](https://github.com/TiltTek/rpg-data-basic-roleplaying) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-data-basic-roleplaying)) — Les caractéristiques, compétences, professions, pouvoirs et armures de Basic Roleplaying, avec leur avis de licence ORC
+- [`tilttek/rpg-data-24xx`](https://github.com/TiltTek/rpg-data-24xx) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rpg-data-24xx)) — Les compétences, dés, équipement et résultats de 24XX, avec la mention qu'ils exigent
 
 </details>
 
@@ -527,7 +545,7 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 </details>
 
 <details>
-<summary><b>Trouver des joueurs et soirées de jeux</b> — ✅ 9</summary>
+<summary><b>Trouver des joueurs et soirées de jeux</b> — ✅ 12</summary>
 
 - [`tilttek/game-catalog`](https://github.com/TiltTek/game-catalog) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/game-catalog)) — Un catalogue de jeux unique que chaque site active : BoardGameGeek, RPGGeek, saisie, errata
 - [`tilttek/looking-for-group`](https://github.com/TiltTek/looking-for-group) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/looking-for-group)) — Trouver des joueurs par système, par lieu ou en ligne
@@ -538,11 +556,14 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 - [`tilttek/play-log`](https://github.com/TiltTek/play-log) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/play-log)) — Le journal des parties jouées, aux joueurs anonymes par défaut
 - [`tilttek/rating`](https://github.com/TiltTek/rating) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/rating)) — Le classement Elo par jeu, privé par défaut, avec un mode amical sans cote
 - [`tilttek/looking-for-group-bundle`](https://github.com/TiltTek/looking-for-group-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/looking-for-group-bundle)) — Recherche de groupe dans une application Symfony : annonces et recherches de tables sur matchmaking-bundle, avec les détails et les messages de candidature gardés dans Doctrine DBAL
+- [`tilttek/play-log-bundle`](https://github.com/TiltTek/play-log-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/play-log-bundle)) — Le journal des parties dans Symfony : scores et gagnants, places que chaque membre confirme, statistiques des membres et des groupes
+- [`tilttek/game-shelf-bundle`](https://github.com/TiltTek/game-shelf-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/game-shelf-bundle)) — Les étagères de jeux dans Symfony : jeux possédés, échangés et souhaités, import de collection et choix de qui les voit
+- [`tilttek/game-night-bundle`](https://github.com/TiltTek/game-night-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/game-night-bundle)) — Les soirées de jeux dans Symfony : inscription avec un invité, liste d'attente, tables et votes sur les jeux que prévoient les hôtes
 
 </details>
 
 <details>
-<summary><b>Jeux et concours</b> — ✅ 14 · 🧪 1</summary>
+<summary><b>Jeux et concours</b> — ✅ 15 · 🧪 1</summary>
 
 - [`tilttek/quiz`](https://github.com/TiltTek/quiz) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/quiz)) — Les jeux-questionnaires : questions, minuterie, score
 - [`tilttek/bingo`](https://github.com/TiltTek/bingo) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/bingo)) — Le bingo aux cartes tirées d'un secret du serveur, cartes imprimées vérifiables
@@ -558,6 +579,7 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 - [`tilttek/game-engine-bundle`](https://github.com/TiltTek/game-engine-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/game-engine-bundle)) — Des tables de jeu dans Symfony : sièges opaques, DBAL, verrou, Mercure privé
 - [`tilttek/turn-clock`](https://github.com/TiltTek/turn-clock) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/turn-clock)) — Les horloges de tour : temps initial, temps par coup, coups par jour
 - [`tilttek/escape-room-bundle`](https://github.com/TiltTek/escape-room-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/escape-room-bundle)) — Les jeux d'évasion dans Symfony : la console de l'animateur, les indices en temps réel et les séances réservables
+- [`tilttek/cosplay-contest-bundle`](https://github.com/TiltTek/cosplay-contest-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/cosplay-contest-bundle)) — Le concours de costumes dans Symfony : inscriptions et liste d'attente, jury, ordre de passage, vote du public par badge et prix
 - `tilttek/jam` · 🧪 en incubation — Les concours de création à thème et à échéance : soumissions, votes et jury
 
 </details>
