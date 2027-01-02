@@ -91,7 +91,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 
 ✅ **released** · 🧪 **in incubation**
 
-**155 packages:** 150 released, 5 in incubation. The released packages are developed in the public monorepo
+**158 packages:** 151 released, 7 in incubation. The released packages are developed in the public monorepo
 [`tilttek`](https://github.com/TiltTek/tilttek), each split into its own read-only repository.
 
 <details>
@@ -196,7 +196,7 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 </details>
 
 <details>
-<summary><b>Characters</b> — ✅ 10</summary>
+<summary><b>Characters</b> — ✅ 11</summary>
 
 - [`tilttek/character-sheet`](https://github.com/TiltTek/character-sheet) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/character-sheet)) — Character sheets per system: computed attributes, equipment
 - [`tilttek/inventory`](https://github.com/TiltTek/inventory) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/inventory)) — A character's inventory and encumbrance
@@ -208,11 +208,12 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 - [`tilttek/polyglot`](https://github.com/TiltTek/polyglot) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/polyglot)) — The languages a character speaks and reads, and what they understand of a text
 - [`tilttek/character-retirement`](https://github.com/TiltTek/character-retirement) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/character-retirement)) — A character's retirement or death, and their memorial
 - [`tilttek/crafting`](https://github.com/TiltTek/crafting) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/crafting)) — Item recipes that combine or evolve items
+- [`tilttek/random-character-bundle`](https://github.com/TiltTek/random-character-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/random-character-bundle)) — A random character button in Symfony, characters shared by their seed
 
 </details>
 
 <details>
-<summary><b>Campaigns &amp; worlds</b> — ✅ 19</summary>
+<summary><b>Campaigns &amp; worlds</b> — ✅ 19 · 🧪 2</summary>
 
 - [`tilttek/session-scheduler`](https://github.com/TiltTek/session-scheduler) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/session-scheduler)) — Campaign sessions: recurrence, absences, rescheduling
 - [`tilttek/campaign-wiki`](https://github.com/TiltTek/campaign-wiki) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/campaign-wiki)) — A campaign wiki and the GM's secrets
@@ -233,6 +234,8 @@ raffles never sell chances, packs publish their odds, and leaderboards are opt-i
 - [`tilttek/journal-bundle`](https://github.com/TiltTek/journal-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/journal-bundle)) — A campaign's journal in Symfony: entries and blocks stored at a version, exported and erased
 - [`tilttek/hexcrawl`](https://github.com/TiltTek/hexcrawl) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/hexcrawl)) — The land of a hex crawl shaped from a seed: relief, sea level, rivers and the climbs of a route
 - [`tilttek/session-scheduler-bundle`](https://github.com/TiltTek/session-scheduler-bundle) · ✅ released ([Packagist](https://packagist.org/packages/tilttek/session-scheduler-bundle)) — The sessions of a campaign in Symfony: recurrence, absences and rescheduling, on top of session-scheduler
+- `tilttek/campaign-archive` · 🧪 in incubation — The sections of a campaign written to a ZIP archive, read and restored
+- `tilttek/campaign-archive-bundle` · 🧪 in incubation — The export and import screens of a campaign in Symfony
 
 </details>
 
@@ -399,7 +402,7 @@ probabilités, et les classements se font sur accord.
 
 ✅ **publié** · 🧪 **en incubation**
 
-**155 paquets :** 150 publiés, 5 en incubation. Les paquets publiés sont développés dans
+**158 paquets :** 151 publiés, 7 en incubation. Les paquets publiés sont développés dans
 le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés chacun dans son propre dépôt en lecture seule.
 
 <details>
@@ -504,7 +507,7 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 </details>
 
 <details>
-<summary><b>Personnages</b> — ✅ 10</summary>
+<summary><b>Personnages</b> — ✅ 11</summary>
 
 - [`tilttek/character-sheet`](https://github.com/TiltTek/character-sheet) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/character-sheet)) — La fiche de personnage selon le système : caractéristiques calculées, équipement
 - [`tilttek/inventory`](https://github.com/TiltTek/inventory) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/inventory)) — L'inventaire d'un personnage et son encombrement
@@ -516,11 +519,12 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 - [`tilttek/polyglot`](https://github.com/TiltTek/polyglot) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/polyglot)) — Les langues qu'un personnage parle et lit, et ce qu'il comprend d'un texte
 - [`tilttek/character-retirement`](https://github.com/TiltTek/character-retirement) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/character-retirement)) — La retraite ou la mort d'un personnage, et son mémorial
 - [`tilttek/crafting`](https://github.com/TiltTek/crafting) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/crafting)) — Les recettes d'objets qui combinent ou font évoluer des objets
+- [`tilttek/random-character-bundle`](https://github.com/TiltTek/random-character-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/random-character-bundle)) — Le bouton du personnage tiré au hasard dans Symfony, partagé par sa graine
 
 </details>
 
 <details>
-<summary><b>Campagnes et mondes</b> — ✅ 19</summary>
+<summary><b>Campagnes et mondes</b> — ✅ 19 · 🧪 2</summary>
 
 - [`tilttek/session-scheduler`](https://github.com/TiltTek/session-scheduler) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/session-scheduler)) — Les séances d'une campagne : récurrence, absences, report
 - [`tilttek/campaign-wiki`](https://github.com/TiltTek/campaign-wiki) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/campaign-wiki)) — Le wiki d'une campagne et les secrets du meneur
@@ -541,6 +545,8 @@ le monodépôt public [`tilttek`](https://github.com/TiltTek/tilttek), scindés 
 - [`tilttek/journal-bundle`](https://github.com/TiltTek/journal-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/journal-bundle)) — Le journal d'une campagne dans Symfony : entrées et blocs gardés par version, exportés et effacés
 - [`tilttek/hexcrawl`](https://github.com/TiltTek/hexcrawl) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/hexcrawl)) — Le terrain d'une exploration par hexagones, tiré d'une graine : relief, niveau de la mer, rivières et montées d'un trajet
 - [`tilttek/session-scheduler-bundle`](https://github.com/TiltTek/session-scheduler-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/tilttek/session-scheduler-bundle)) — Les séances d'une campagne dans Symfony : récurrence, absences et report, au-dessus de session-scheduler
+- `tilttek/campaign-archive` · 🧪 en incubation — Les sections d'une campagne écrites dans une archive ZIP, lues et restaurées
+- `tilttek/campaign-archive-bundle` · 🧪 en incubation — Les écrans d'exportation et d'importation d'une campagne dans Symfony
 
 </details>
 
